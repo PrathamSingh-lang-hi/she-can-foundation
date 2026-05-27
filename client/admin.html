@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard - She Can Foundation</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+
+  <div class="dashboard">
+    <header>
+      <div>
+        <h1>Admin Dashboard</h1>
+        <p>Manage She Can Foundation form submissions</p>
+      </div>
+
+      <div class="header-actions">
+        <button onclick="downloadCSV()">Export CSV</button>
+        <a href="index.html">Back to Form</a>
+      </div>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h2 id="totalCount">0</h2>
+        <p>Total Submissions</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="todayCount">0</h2>
+        <p>Today’s Submissions</p>
+      </div>
+
+      <div class="stat-card">
+        <h2 id="uniqueCount">0</h2>
+        <p>Unique Emails</p>
+      </div>
+    </section>
+
+    <section class="table-card">
+      <div class="table-header">
+        <h2>Submitted Messages</h2>
+
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search by name, email, or message..."
+        />
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Email</th>
+              <th>Message</th>
+              <th>Date</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody id="submissionsTable">
+            <tr>
+              <td colspan="5">Loading submissions...</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>
